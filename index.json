@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-livetalk",
+  "kind": "livetalk",
+  "assetVersion": "7.1.0.95",
+  "updatedAt": "2026-11-28T10:24:06.822694+00:00",
+  "bundleCount": 1,
+  "fileCount": 8,
+  "totalBytes": 3999928,
+  "files": [
+    {
+      "path": "voice/areatalk_2_007/vo_scn-sta001.wav",
+      "bundleName": "livetalk/voice/areatalk_2_007",
+      "sha256": "3b5c85adae8e3bff31afb748bfa3d4082e6c507a8fb169580c373462ce7ccabd",
+      "size": 244830,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "voice/areatalk_2_007/vo_scn-sta002.wav",
+      "bundleName": "livetalk/voice/areatalk_2_007",
+      "sha256": "97327a682ce18b0aa3bf409a62e53e967bc0209fb65cf25f83033b16d4eb8c64",
+      "size": 346952,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "voice/areatalk_2_007/vo_scn-sta003.wav",
+      "bundleName": "livetalk/voice/areatalk_2_007",
+      "sha256": "a823c916e7eb5e2673554e888b0630d2bb3205490766c804d7aee8c1d02fafe2",
+      "size": 640422,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "voice/areatalk_2_007/vo_scn-sta004.wav",
+      "bundleName": "livetalk/voice/areatalk_2_007",
+      "sha256": "e57c760e84340b971c0943ec7f24bd7e58eb88c0dd81b5628e33fb6379266e09",
+      "size": 584228,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "voice/areatalk_2_007/vo_scn-stb001.wav",
+      "bundleName": "livetalk/voice/areatalk_2_007",
+      "sha256": "b3a4f9b56b28df9e75a391b577c8052d6e540ec5f6c6516301ce8d0c0e611fb7",
+      "size": 252136,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "voice/areatalk_2_007/vo_scn-stb002.wav",
+      "bundleName": "livetalk/voice/areatalk_2_007",
+      "sha256": "d875cc245eaab472b6bc266c4c631ccae011de5d2da039fd0aa161017054a32a",
+      "size": 554422,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "voice/areatalk_2_007/vo_scn-stb003.wav",
+      "bundleName": "livetalk/voice/areatalk_2_007",
+      "sha256": "4317938ef4682456aca9a63fde975f2a599a543dfb88f7c4033a3536a1df90d7",
+      "size": 470764,
+      "width": null,
+      "height": null
+    },
+    {
+      "path": "voice/areatalk_2_007/vo_scn-stb004.wav",
+      "bundleName": "livetalk/voice/areatalk_2_007",
+      "sha256": "b0b38ec0445e555e4107a32d2227580619204ab75e01097943a1939fd5558e69",
+      "size": 906174,
+      "width": null,
+      "height": null
+    }
+  ],
+  "bundles": [
+    {
+      "path": "bundles/livetalk/voice/areatalk_2_007",
+      "bundleName": "livetalk/voice/areatalk_2_007",
+      "sha256": "cd0e7410f11193b37e7e5502dff91487962d01d13d841c4783d4948ec5b2cc67",
+      "size": 399802
+    }
+  ],
+  "bundleBytes": 399802
+}

@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-livetalk",
+  "kind": "livetalk",
+  "mode": "parent-only",
+  "childManaged": false,
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-livetalk/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-livetalk/",
+  "status": "ready"
+}
